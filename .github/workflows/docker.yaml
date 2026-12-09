@@ -1,0 +1,11 @@
+name: Docker
+on: push
+
+
+jobs:
+  docker:
+     runs-on: ubuntu-22.04
+     steps:
+     - run: echo  docker login -u mdhack -p @MDhack0316
+     - name: buiding image
+       run:  echo  docker build -t mayank . 
