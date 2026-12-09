@@ -1,0 +1,14 @@
+name: my github action
+on: 
+  push:
+    branches: main
+
+jobs:
+   testing:
+      runs-on: ubuntu-24.04
+      steps:
+        - name: listing files
+          run: ls
+        - name: read index file
+          run: cat index.html
+    
