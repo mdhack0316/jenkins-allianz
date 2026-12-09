@@ -7,6 +7,8 @@ jobs:
    testing:
       runs-on: ubuntu-24.04
       steps:
+        - name: checking out
+          uses: actions/checkout@v7
         - name: listing files
           run: ls
         - name: read index file
